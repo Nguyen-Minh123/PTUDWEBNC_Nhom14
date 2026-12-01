@@ -1,0 +1,6 @@
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Bản clone dự án cũ bị lồng bên trong thư mục tài liệu
+PTUDWNC/PTUDWEBNC_Nhom14/
